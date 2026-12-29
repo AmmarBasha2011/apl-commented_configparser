@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة commented_configparser للغة APL
 
 مكتبة commentedconfigparser للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `commentedconfigparser`.
